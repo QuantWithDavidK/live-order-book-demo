@@ -1,0 +1,6 @@
+.env
+*.csv
+*.jsonl
+__pycache__/
+*.pyc
+database/
